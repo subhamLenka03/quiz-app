@@ -1,0 +1,105 @@
+/* Center the whole app nicely */
+.App {
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #c3ecb2, #7dd8f3);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Quiz container box */
+.quiz-container {
+  background-color: #ffffff;
+  width: 60%;
+  max-width: 600px;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.quiz-container:hover {
+  transform: scale(1.01);
+}
+
+/* Question text */
+h2 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Option list */
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Each option */
+li {
+  background-color: #f8f8f8;
+  margin: 12px 0;
+  padding: 12px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1.1rem;
+  color: #333;
+  transition: background-color 0.3s, transform 0.2s;
+  border: 2px solid transparent;
+}
+
+/* Hover and selected states */
+li:hover {
+  background-color: #e0f7fa;
+  transform: translateY(-2px);
+}
+
+.selected {
+  background-color: #b3e5fc;
+  border: 2px solid #0288d1;
+}
+
+/* Next button */
+.button, .restart-btn {
+  background-color: #0dbc72;
+  color: white;
+  font-weight: 600;
+  border-radius: 25px;
+  width: 50%;
+  padding: 12px;
+  margin-top: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  /* border-radius: 25px;
+  width: 50%;
+  padding: 12px;
+  margin-top: 25px; */
+}
+
+.button:hover {
+  background-color: #0aa863;
+  transform: scale(1.05);
+}
+
+/* Disabled button */
+.button-disable {
+  background-color: #ccc;
+  color: #666;
+  border-radius: 25px;
+  width: 50%;
+  padding: 12px;
+  margin-top: 25px;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* Score screen */
+.score {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #333;
+}
